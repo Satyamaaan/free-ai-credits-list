@@ -1,25 +1,25 @@
 # Free AI credits
 
-A list of free AI credits. 272 right now. Take what you need.
+A list of free AI credits. 291 right now. Take what you need.
 
 The same list with search and filters: [newish.dev](https://newish.dev)
 
 Just the ones with [no credit card](https://newish.dev/no-credit-card/) or [for startups](https://newish.dev/startups/).
 
-Links last checked December 31, 2026. Every link goes to the official page. Read it before you sign up, because offers change.
+Links last checked January 2, 2027. Every link goes to the official page. Read it before you sign up, because offers change.
 
-72 of these need no card and no application. If a card isn't mentioned, the official page didn't say.
+76 of these need no card and no application. If a card isn't mentioned, the official page didn't say.
 
 ## Contents
 
-- [Ending soon](#ending-soon) (11)
-- [LLM APIs](#llm-apis) (36)
-- [GPUs and inference](#gpus-and-inference) (23)
-- [AI coding and agents](#ai-coding-and-agents) (53)
-- [Voice and audio](#voice-and-audio) (27)
-- [Cloud](#cloud) (50)
-- [Search, data and docs](#search-data-and-docs) (59)
-- [Productivity](#productivity) (13)
+- [Ending soon](#ending-soon) (9)
+- [LLM APIs](#llm-apis) (40)
+- [GPUs and inference](#gpus-and-inference) (27)
+- [AI coding and agents](#ai-coding-and-agents) (55)
+- [Voice and audio](#voice-and-audio) (28)
+- [Cloud](#cloud) (53)
+- [Search, data and docs](#search-data-and-docs) (63)
+- [Productivity](#productivity) (16)
 - [Missing one?](#missing-one)
 
 ## Ending soon
@@ -28,17 +28,15 @@ On Newish: [newish.dev/limited-time](https://newish.dev/limited-time/)
 
 | Offer | What you get | Who can get it | How | Ends |
 | --- | --- | --- | --- | --- |
-| [Replit Pro, 2 months free](https://replit.com/holiday-promo-2026) | 2 months of Pro, about $200 | New signups with a business email. Personal emails excluded. | Sign up, no card | Jan 1, 2027, 07:59 UTC |
-| [Sybil open models](https://sybil.com/pricing) | Free open models until January 1, 2027 | Chat and an OpenAI-compatible API. Paid plans or credits from January 1. | Sign up | Jan 1, 2027, 17:00 UTC |
 | [Render holiday credits](https://render.com/blog/git-push-into-2027) | $15 in Render credits, good for 2 months | New or free-tier workspaces, with code GITPUSH2027. Payment method needed. | Sign up, card needed | Jan 3, 2027, 07:59 UTC |
-| [Hyperset: December Build Pass](https://hypersetai.com/december) | 100 credits, plus free access until Jan 3 | Anyone with a Hyperset account, new or existing. Never converts to paid. | Sign up, no card | Jan 3, 2027 |
 | [Zapier MCP](https://zapier.com/pricing) | Free tool calls through January 5, 2027 | Lets your AI agent act in 10,000+ apps. On the Free plan too. | Sign up | Jan 5, 2027 |
 | [Fireworks AI: Free model training](https://docs.fireworks.ai/fine-tuning/training-api/free-training) | Free training on two open models | One free run per model at a time, on Inkling 2 Small and GLM 5.3 Flash. | Sign up | Jan 7, 2027 |
-| [Inferaft free tokens](https://inferaft.com/) | 10M tokens free every day through January 8, 2027 | DeepSeek V4.1 Flash for your coding agent. Sign in with Google, no card needed. | Sign up, no card | Jan 8, 2027 |
+| [Hyperset: December Build Pass](https://hypersetai.com/promotions/december-2026) | 100 credits, plus free access until Jan 9 | Anyone with a Hyperset account, new or existing. Never converts to paid. | Sign up, no card | Jan 9, 2027 |
 | [Sakana Code launch credits](https://sakana.ai/code/) | $10 in API credits, good for 1 month | First 5,000 accounts on the Sakana API Platform. New and existing accounts. | Sign up | Jan 31, 2027, 14:59 UTC |
 | [Cognition: Devin Red Teaming](https://devin.ai/blog/red-teaming) | 1 free red team test per organization, through January | AI agents attack your live systems, prove what they find and propose fixes. | Sign up | Jan 31, 2027 |
 | [Google Vids AI videos](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/) | Up to 25 videos made with AI at no cost | Any personal Google or Google Workspace account. Usually four a month. | Sign up | Jan 31, 2027 |
 | [PLaMo Translate API](https://plamo.preferredai.jp/translate-api) | Free translation API, 2M characters a day | Free translation model, 53 languages, sign up with an email. Site is in Japanese. | Sign up, no card | Jan 31, 2027 |
+| [ena](https://ena.work/) | Free on every feature through February 28, 2027 | An AI agent you ask from Slack. Needs a Mac and your own Claude or ChatGPT plan. | Sign up, no card | Feb 28, 2027 |
 
 ## LLM APIs
 
@@ -51,6 +49,7 @@ On Newish: [newish.dev/llm-api](https://newish.dev/llm-api/)
 | [AxForge free tokens](https://axforge.ai/pricing) | 3M free tokens every 30 days | Open models hosted in Europe. Needs a card check, but nothing is charged. | Sign up, card needed |
 | [Berget AI Trial](https://berget.ai/pricing) | About $5 in starting credits, with no monthly cost | Open AI models run in Swedish data centres. Your prompts are never stored. | Sign up |
 | [Bivia by Articul8](https://articul8.ai/bivia) | 1B tokens free, for one-shot decisions | A decision model for agents that reads text, images, audio and video. No card. | Sign up, no card |
+| [BuildItOmi: Arka API](https://arka.builditomi.com/pricing) | 10M free tokens to start, no card needed | BuildItOmi's own model for coding and agents. The free tokens don't expire. | Sign up, no card |
 | [Contextual AI: On-Demand free credits](https://docs.contextual.ai/admin-setup/pricing-billing) | $25 free credits to start | Pay-as-you-go with no commitments. A card is needed to buy more credits. | Sign up |
 | [deAPI free credits](https://deapi.ai/) | $5 in free credits, good for 30 days | One key for chat, image, video and music models. Needs a card check, no charge. | Sign up, card needed |
 | [DeepL API Developer plan](https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans) | 1M characters of free translation, once | Translate text from your own app. A one-time amount that doesn't reset. | Sign up |
@@ -60,6 +59,7 @@ On Newish: [newish.dev/llm-api](https://newish.dev/llm-api/)
 | [Google Cloud: Gemini express mode free tier](https://docs.cloud.google.com/gemini/platform/models/start/express-mode) | 90 days of free Gemini access, within quotas | New Google Cloud users with a gmail.com account. No billing details needed. | Sign up, no card |
 | [Groq Free plan](https://console.groq.com/docs/rate-limits) | 200K free tokens a day on each text model | Very fast open models by API, plus Whisper. Up to 100 requests a day each. | Sign up |
 | [Hanzo free trial credits](https://docs.hanzo.ai/docs/startups) | $5 in free trial credits, no card needed | Many AI models through one API. For anyone who makes an account. | Sign up, no card |
+| [Infomaniak AI Services](https://www.infomaniak.com/en/hosting/ai-services) | 1M free credits to use within one month | Open-source models by API, hosted in Switzerland. For one month. A card is required. | Sign up, card needed |
 | [Isaacus: Free API credits](https://isaacus.com/pricing) | $100 in API credits, redeem within 2 months | New API users who add a payment method. A card is required. | Sign up, card needed |
 | [Jina AI: Free trial API key](https://jina.ai/api-dashboard/pricing/) | 10M free tokens on the trial key | A free trial key for Reader, Search, Embeddings and Reranker. | Sign up |
 | [KRAFTON: Raon-1 mini API](https://raon-mini.krafton.ai/en) | Free API access for a limited time | Sign up for a key. Korean and English model. Per-user limits may apply. | Sign up |
@@ -77,11 +77,13 @@ On Newish: [newish.dev/llm-api](https://newish.dev/llm-api/)
 | [BytePlus AI Startups Accelerator](https://www.byteplus.com/en/contact-us/vstart) | Up to $100K in cloud coupons, plus AI credits | ByteDance's cloud and models, for startups up to Series D. By application. | Apply |
 | [EUrouter Startup Program](https://www.eurouter.ai/startups) | 12 months of the Pro plan free, for startups that apply | One API for many AI models, hosted in Europe. You still pay what the models cost. | Apply |
 | [Grok for Startups](https://grok.com/startups/apply) | Credits sized to your team. The page doesn't say how much | Startups with a company work email. Reviewed by hand on traction, revenue and AI spend. | Apply |
-| [Hanzo Startup Program](https://hanzo.ai/startups) | Up to $150K in Hanzo Cloud credits | Startups with tier-1 venture or accelerator backing. Application needed. | Apply, VC-backed only |
+| [Hanzo Startup Program](https://hanzo.ai/startups) | Up to $150K in Hanzo Cloud credits | Startups backed by a tier-1 venture firm. Application needed. | Apply, VC-backed only |
 | [Inference.net grants](https://inference.net/grants/) | Up to $10K in free compute for open-source projects | Run open AI models through one API. For developers and researchers in open source. | Apply |
 | [MoonMath.ai: Zro for Startups](https://zro.moonmath.ai/startups) | Up to $5,000 in AI model credits, plus a 1:1 match | Private AI models for security, privacy and cryptography work. Top-ups are matched. | Apply |
 | [PixVerse on AWS Activate](https://startups.aws.com/offers/pixverse-ai) | 3,000 free API credits for AI video | AI video through an API, for AWS Activate startups. Adds 10% off later use. | Apply |
+| [Upstage for Startups](https://www.upstage.ai/startups) | $1,000 in Solar API credits for 90 days | For startups under seven years old that plan to ship on the Solar models. | Apply |
 | [Wiro for Startups](https://wiro.ai/startups) | Up to $5,000 in API credits, from $200 | One API for over 1,000 AI models. A live product gets $200, no card to apply. | Apply, no card |
+| [Z.ai Startups Program](https://startup.z.ai/) | Up to 1B tokens with volume pricing after that | API credits for building on the GLM models. You apply with a Z.ai account. | Apply |
 
 ## GPUs and inference
 
@@ -91,17 +93,21 @@ On Newish: [newish.dev/gpu](https://newish.dev/gpu/)
 | --- | --- | --- | --- |
 | [AceCloud: Free credits](https://acecloud.ai/faqs/) | $200 in free credits, valid for 30 days | New users. No credit card required. | Sign up, no card |
 | [Anyscale: Signup credit](https://www.anyscale.com/pricing) | $100 credit to get started | Start for free. The page also lists $500 in credits for KubeRay. | Sign up |
+| [Cerebras](https://www.cerebras.ai/pricing) | $5 in API credit, good for 30 days | Open models at very high speed, on its own giant chips. For testing. Card needed. | Sign up, card needed |
 | [Cloudflare: Workers AI free allocation](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 10,000 Neurons of AI use a day, reset daily | Run open models on Cloudflare's network. Some newer ones need a paid plan. | Sign up |
+| [Google Colab](https://research.google.com/colaboratory/faq.html) | Free GPUs and TPUs, when they're available | Python notebooks in your browser with free GPUs and TPUs. Limits change with demand. | Sign up |
 | [Infercom: SambaNova Cloud API credits](https://cloud.infercom.ai/plans) | About $5 in API credits, good for 90 days | Any developer who signs up. No credit card needed. | Sign up, no card |
 | [Kaggle Notebooks](https://www.kaggle.com/docs/efficient-gpu-usage) | 30 hours of free GPU time every week | NVIDIA P100 GPUs in your browser, for training and experiments. Resets weekly. | Sign up |
 | [Modal Starter plan](https://modal.com/pricing) | $30 in free compute credits every month | GPUs, CPUs and sandboxes billed by the second. The plan has no monthly fee. | Sign up |
 | [Moondream Cloud](https://moondream.ai/pricing) | $5 in free vision model usage every month | Ask questions about images, find objects and fine-tune. In every workspace. | Sign up |
 | [Nebius: AI Builder Program](https://dev.nebius.com/builders) | $125 in credits, split across four services | AI builders. Free to join, no credit card needed. | Sign up, no card |
+| [Abstract for Startups](https://abstract.inc/startups) | $25,000 in credits for robot and language models | Startups can apply to run robot and language models on Abstract. | Apply |
 | [AMD: AI Developer Program](https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html) | $100 in MI300X cloud credits, good for 30 days | Developers who apply. Free to join. | Apply, no card |
 | [Baseten for Startups](https://www.baseten.co/talk-to-us/startup-program/) | Up to $25K for deployments and training, plus up to $2.5K for model APIs | Accepted startups only. Apply through a form. | Apply |
 | [DeepInfra: DeepStart](https://deepinfra.com/deepstart) | 50B free tokens for 1 year, about $1K at V4 Flash prices | Startups that raised $250K to $10M, founded in the last 2 years, with a work email. | Apply, VC-backed only |
 | [Denvr AI Ascend](https://www.denvr.com/ai-ascend) | Up to $25K in starting GPU credits | NVIDIA and Intel GPUs to train and run models. US, Canada and UK startups only. | Apply |
 | [fal Startup Program](https://fal.ai/startup-program) | Up to $5,000 in credits, from $1,000 | For startups in Europe and Asia with traction or funding. Everyone starts at $1,000. | Apply |
+| [Lambda for Inception members](https://lambda.com/nvidia-inception) | $1,000 in on-demand GPU credits for 12 months | GPU time for NVIDIA Inception startups. Card needed, and India isn't listed. | Apply, card needed |
 | [Logits Startup Program](https://logits.ai/startups) | Up to $5K: $1K free, plus up to $4K matched | Bootstrapped or raised under $500K, with a live product and users. Card needed to redeem. | Apply, card needed |
 | [Modal for Builders](https://modal.com/builders) | $1K to $5K in compute credits for most projects | Anyone with a specific AI project. No large following required. | Apply |
 | [Parasail for startups](https://www.parasail.io/startups) | Up to $50K in inference credits, valid 6 months | For products at 100M+ tokens a day, live or launching within 90 days. | Apply |
@@ -126,6 +132,7 @@ On Newish: [newish.dev/ai-coding](https://newish.dev/ai-coding/)
 | [Braintrust Starter](https://www.braintrust.dev/pricing) | 10K free scores a month, plus 1 GB of data | Test and trace your AI app with your whole team. No credit card. | Sign up, no card |
 | [Browserbase](https://www.browserbase.com/pricing) | $5 in AI model tokens on the free plan | Cloud browsers your AI agent can use, plus 1,000 searches. No credit card needed. | Sign up, no card |
 | [CodeRabbit for individuals](https://www.coderabbit.ai/pricing) | $50 in code review credits every month, no card | AI reviews your code before you merge it. For one developer on a personal GitHub account. | Sign up, no card |
+| [Cognee Cloud](https://docs.cognee.ai/cognee-cloud/functionality/account-and-billing) | $10 in free credit, about 100M tokens | Long-term memory for AI agents. No card, and the first workspace is free. | Sign up, no card |
 | [Comet: Opik Free Cloud](https://www.comet.com/site/pricing/) | 25,000 tracked steps a month, for up to 10 people | Record and test every step your AI agent takes. Up to 10 people, 60 days of data. | Sign up |
 | [Composio Hobby plan](https://composio.dev/pricing/platform) | 100,000 agent tool calls a month | Let your AI agent work in Gmail, Slack, Notion and 2,000+ apps. No card needed. | Sign up, no card |
 | [dl.new](https://dl.new/pricing) | 10M tokens a week of DeepSeek V4.1 Flash | For coding agents. The figure assumes mostly cached input. GitHub sign-in, no card. | Sign up, no card |
@@ -145,7 +152,7 @@ On Newish: [newish.dev/ai-coding](https://newish.dev/ai-coding/)
 | [Mable Free](https://studio.mable.gg/billing-policy) | Free AI game making that refills every week, no card | Describe a game and AI builds it, with art and sound. The weekly limit isn't published. | Sign up, no card |
 | [Mastra: Cloud Free plan](https://mastra.ai/pricing) | Unlimited agents and deployments at $0 a month | Build and test your first agents. Card requirement is not stated. | Sign up |
 | [Modeinspect: Hobby plan](https://modeinspect.com/pricing) | 100 free agent messages every month | Start free on Hobby. No credit card required. | Sign up, no card |
-| [Oumi](https://oumi.ai/pricing) | $50 in credits for 3 months, with a company email | Make training data, then fine-tune and test your own model. $25 with a personal email. | Sign up |
+| [Oumi](https://oumi.ai/pricing) | $50 in credits at most, for 3 months | Make training data, then fine-tune and test your own AI model. | Sign up |
 | [Oya free credits](https://getoya.ai/pricing) | $10 in credits that do not expire, no card | Build and run AI agents. $5 when you sign up, $5 more when you connect GitHub. | Sign up, no card |
 | [Pipedream Free plan](https://pipedream.com/pricing) | Free for building and testing, no card | Connect your AI agent to 3,000+ apps. Going live needs a paid plan. | Sign up, no card |
 | [Runta](https://runta.com/pricing/) | $50 in free credits, about a month for one agent | Always-on cloud machines for your AI agents. No credit card needed. | Sign up, no card |
@@ -161,6 +168,7 @@ On Newish: [newish.dev/ai-coding](https://newish.dev/ai-coding/)
 | [Future AGI: Startup Program](https://futureagi.com/startups/) | 6 months on a paid plan, plus free credits | AI startups, solo founders included. No credit card to apply. | Apply, no card |
 | [GitHub for Startups](https://github.com/enterprise/startups) | $10K in credits for Enterprise, Copilot and Actions | Needs outside funding and a partner VC, accelerator or startup organization. Card needed. | Apply, card needed |
 | [Grok for Builders](https://grok.com/builders) | An Ultra subscription if you get in | Developers and open source maintainers. Sign in to apply. | Apply |
+| [Hatchet for Startups](https://hatchet.run/startups) | $3,000 in credits over your first 12 months | Background jobs and agents that survive crashes. Under 5 years old, under $10M raised. | Apply |
 | [Indent for Startups](https://indent.com/startups) | $10K in Indent credits for approved startups | An AI teammate for fixes, code changes and reviews. Credits land on approval day. | Apply |
 | [Kiro for Students](https://kiro.dev/students/) | 1,000 Kiro credits a month for a year | For students at 170+ listed universities, none in India yet. No card. | Apply, no card |
 | [LangChain: LangSmith for Startups](https://www.langchain.com/startups) | $10K in LangSmith credits for a year | Up to Series A and backed by one of LangChain's partner VCs. First-time customers. | Apply, VC-backed only |
@@ -185,6 +193,7 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [ElevenLabs Free plan](https://elevenlabs.io/pricing) | 10,000 free credits every month | About 10 minutes of speech, for personal use only. Sound effects and music too. | Sign up |
 | [Gladia: Free credits](https://www.gladia.io/pricing) | About $53 free credits to start | Self-serve pay-as-you-go. No subscription. | Sign up |
 | [Gradium Free plan](https://gradium.ai/pricing) | 20,000 free voice credits every month | Turn text into speech and speech into text. For personal, non-commercial use. | Sign up |
+| [PolyAI free credit](https://poly.ai/pricing) | $20 in free credit to get started | Build phone agents that talk. Covers about 211 minutes of calls. A card is needed. | Sign up, card needed |
 | [Rime free plan](https://rime.ai/pricing) | $50 of voice AI usage every month, no card | Voices for phone agents and apps, plus speech to text. Works on every Rime model. | Sign up, no card |
 | [Speechmatics free credits](https://www.speechmatics.com/pricing) | $100 in free credits when you start | Speech to text and voice agents. No card needed to start. | Sign up, no card |
 | [Telnyx AI credits](https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts) | $25 in AI credits, plus a US phone number | For AI models and voice assistants. Sign up with an email, no card. | Sign up, no card |
@@ -219,9 +228,10 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [Daytona free compute](https://www.daytona.com/pricing) | $100 in compute for verifying your email | Computers for AI agents. Add a card for another $100. | Sign up, no card |
 | [Docker Cloud Sandboxes](https://www.docker.com/blog/docker-sandboxes-built-in-inference/) | $50 in Cloud Sandboxes credit | Run coding agents in the cloud. Free to start on the sbx flex plan, then pay as you go. | Sign up |
 | [E2B Hobby plan](https://e2b.dev/pricing) | $100 in credits, once, when you sign up | Sandboxes where AI agents run code. No card, but some are asked to verify with $5. | Sign up, no card |
+| [Freestyle](https://www.freestyle.sh/pricing) | 200 hours of vCPU time free every month | Virtual machines for AI agents and their code, up to 10 at once. | Sign up |
 | [Microsoft Azure: Azure SQL free tier](https://learn.microsoft.com/azure/azure-sql/database/free-tier) | Up to 10 free databases, with 32 GB of data each | A real SQL database for your app. It can pause at the monthly limit to avoid charges. | Sign up |
 | [Microsoft: Azure for Students](https://azure.microsoft.com/en-us/free/students) | $100 in Azure credit for 12 months | For full-time university students with a school email. No credit card. | Sign up, no card |
-| [MoorHost Free plan](https://moorhost.com/pricing) | $5 of hosting a month, $10 in the first two | Put your app online from your code. If the $5 runs out, it pauses until next month. | Sign up, no card |
+| [MoorHost trial](https://moorhost.com/pricing) | $10 of hosting to use in a 6-day trial | Put your app online from your code. No card, and it pauses after 6 days until you pick a plan. | Sign up, no card |
 | [Neon: Free plan](https://neon.com/pricing) | 100 projects, with 100 CU-hours a month each | No credit card for Free. AI Gateway on Free needs a card and prepaid credits. | Sign up, no card |
 | [Netlify: Free plan](https://www.netlify.com/pricing/) | Free forever, with a 300 credit monthly limit | Free Netlify account. Hard monthly limits, with AI Gateway on every plan. | Sign up |
 | [Northflank Sandbox](https://northflank.com/pricing) | Up to $20 of hosting, every month | 2 services, 2 jobs and 1 database that never sleep. A card is needed. | Sign up, card needed |
@@ -254,8 +264,10 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [IONOS Cloud Startup Program](https://cloud.ionos.com/startup-program) | Up to $100K in cloud credits, up to 24 months | European cloud for companies under 5 years old. Needs payment details. | Apply, card needed |
 | [Koyeb for startups](https://www.koyeb.com/blog/koyeb-for-startups-accelerate-with-credits-for-high-performance-infrastructure) | Up to $30K in CPU and GPU compute credits | Seed stage, in a partner accelerator or with $1M to $5M raised. Bootstrapped can apply. | Apply |
 | [Microsoft for Startups](https://startups.microsoft.com/) | Up to $150K in Azure startup credits | Early-stage startups building software, from idea or MVP through scaling. Application required. | Apply |
+| [Mux for Startups](https://www.mux.com/startups) | $500 in credits to use within a year | Add live and recorded video to your app. For startups new to Mux. | Apply |
 | [Nirvana Labs](https://nirvanalabs.io/startup-credits) | $1,000 in cloud credits, or up to $50K for backed agent teams | Fast servers and storage for AI and data. $250 needs no card, the rest needs one. | Apply, no card |
 | [OVHcloud: Startup Program Start](https://startup.ovhcloud.com/en/startups/) | About $11K free cloud credits for 12 months | Selected pre-seed and seed startups. Decision within a week. | Apply |
+| [Pulumi for Startups](https://www.pulumi.com/pulumi-for-startups/) | Up to $10,000 in credits, for up to 12 months | Set up your cloud from code. Before Series A, with under $1M in yearly revenue. | Apply |
 | [Rabata gen-AI grant](https://rabata.io/grant-application) | $100K in file storage credits, valid for 2 years | Store training data, video and audio. For registered companies building with gen AI. | Apply |
 | [Temporal for Startups](https://temporal.io/startup) | $6K in Temporal Cloud credits for a year | Keeps AI agents and long jobs running through failures. $30M raised or less. | Apply |
 | [TiDB AI Startup Program](https://www.pingcap.com/tidb-ai-startup-program/) | Up to $100K in TiDB Cloud credits, valid for 1 year | AI startups, pre-seed to Series B. A card is needed to use the credits. | Apply, card needed |
@@ -273,6 +285,7 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [Causilo by Nums AI](https://causilo.com/docs/quickstart) | 200M free table cells, usable for 12 months | A model that predicts from tables of data, through Python or an AI assistant. | Sign up |
 | [Cloudflare: AI Search free tier](https://developers.cloudflare.com/ai-search/platform/limits-pricing/) | 5M ingestion tokens a month, plus storage and queries | Every Cloudflare account. Monthly included usage on all Workers plans. | Sign up |
 | [Context.dev: Free credits](https://www.context.dev/pricing) | 1,000 free credits once | No card for 1,000 credits once. A card on pay-as-you-go adds 5,000 once and 1,000 a month. | Sign up, no card |
+| [Crawl4AI Cloud](https://crawl4ai.com/pricing/) | 1,000 credits a month, up to 10,000 plain pages | Turns web pages into clean data for AI. No card, and failed calls are free. | Sign up, no card |
 | [Databricks free trial](https://www.databricks.com/try-databricks) | Up to $400 in credits for a 4-week trial | The full platform for four weeks, made for work use. No card to start. | Sign up, no card |
 | [Epochal monthly credit](https://docs.epochal.com/docs/get-started/pricing) | $10 in free API credit every month | Web search for AI agents, today's web or a past date's. About 2,000 live searches. | Sign up |
 | [Exa Starter credits](https://exa.ai/pricing) | $10 in credits every month, plus a $10 bonus | Web search built for AI agents. No payment method needed. | Sign up, no card |
@@ -309,6 +322,7 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [Documentation.AI Startup Program](https://documentation.ai/startup-program) | 6 months of Pro for free, or 12 for YC and Techstars | Help pages for your product, with AI that answers readers. Needs VC or accelerator. | Apply |
 | [Epochal for open source](https://epochal.com/open-source) | Up to $1,000 in API credits, valid for 12 months | Web search for AI agents, today's web or a past date's. For project maintainers. | Apply |
 | [Epochal for students](https://epochal.com/education) | $100 in API credits, valid for 12 months | Web search for AI agents and research. Researchers can apply for up to $1,000. | Apply |
+| [Estuary for Startups](https://estuary.dev/startup/) | $2,000 in usage credits on the Cloud plan | Moves your data between apps as it changes. For startups with under $5M raised. | Apply |
 | [Exa for Open Source](https://exa.ai/oss) | Up to $10K a month in API credits | Public GitHub projects with an open-source license. You name Exa as a sponsor. | Apply |
 | [Exa for Startups](https://exa.ai/startups) | Up to $15K in Exa API credits | $2.5K on approval, then a 1:1 match up to $5K. Partner codes can give more. | Apply |
 | [Extend for Startups](https://www.extend.ai/startups) | $3K in doc-processing credits that never expire | Startups backed by venture or angel investors. No credit card to start. | Apply, no card, VC-backed only |
@@ -322,7 +336,9 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 | [Nimble for Startups](https://www.nimbleway.com/startups) | Up to $20K in usage credits, $2,500 to start | Bootstrapped to Series A. $2,500 on approval, more as your workflow goes live. | Apply |
 | [Parallel for Startups](https://parallel.ai/startups) | 500K free searches. Most offers last 6 months | Early-stage teams. Need a Parallel account. Unfunded teams can apply. | Apply |
 | [Pinecone for Startups](https://www.pinecone.io/startup-program/) | Free Standard tier and Pro Support, plus credits and discounts | Under 100 employees, Series A or earlier. | Apply |
+| [Prisma for Startups](https://www.prisma.io/programs/startups) | Up to $10,000 off a year of database bills | Raised in the last year, or bootstrapped with $5K in monthly revenue. | Apply |
 | [Tavily for Startups](https://www.tavily.com/startups/) | 100K API credits for 6 months if accepted | Early-stage VC-backed startups. If not accepted, 10K free credits. | Apply, VC-backed only |
+| [Veridion Startup Program](https://veridion.com/company/initiatives) | 30,000 free credits for up to 3 months | Facts on 744.5M companies by API. For teams under 20 with less than $1M in revenue. | Apply |
 | [Weights & Biases](https://www.coreweave.com/forge-pricing) | Free for students, teachers and academic researchers | Track and compare your AI model training. 200 GB of storage and up to 100 seats. | Apply |
 | [Zilliz for Startups](https://zilliz.com/zilliz-for-startups) | Up to $10K in credits, or $1,000 at seed stage | A hosted vector database for AI search and agents. For startups with a seed round or later. | Apply, VC-backed only |
 
@@ -330,9 +346,12 @@ On Newish: [newish.dev/voice-ai](https://newish.dev/voice-ai/)
 
 | Offer | What you get | Who can get it | How |
 | --- | --- | --- | --- |
+| [Activepieces](https://www.activepieces.com/pricing) | 1,000 free credits every month | Automations and AI agents across your apps. No card, up to 5 users. | Sign up, no card |
 | [Intangible Free plan](https://www.intangible.ai/pricing) | 150 credits once, good for about 25 images | Build a 3D scene, then turn it into pictures. Personal use only on this plan. | Sign up |
+| [Krea Free plan](https://www.krea.ai/pricing) | 100 compute units a day on the Free plan | Make images with Krea 3 and real-time models. No card needed, and no commercial license. | Sign up, no card |
 | [Lindy free credits](https://www.lindy.ai/pricing) | $50 in free credits, good for 7 days | An AI teammate for Slack, inbox and meetings. New workspaces only. | Sign up |
 | [Miora Free plan](https://miora.design/pricing) | 250 credits when you sign up, good for about 50 images | Make images, short video and 3D on one canvas. Exports carry no watermark. | Sign up |
+| [WorkBuddy](https://www.workbuddy.ai/docs/workbuddy/pricing) | 100 credits a month, plus 25 a day for checking in | Tencent's AI agent for office work. Check in daily for 25 more credits. | Sign up |
 | [Atlassian for Startups](https://www.atlassian.com/software/startups) | 12 months free of Premium, for up to 50 people | Plan work in Jira, write in Confluence, ask Rovo. Needs a VC or partner accelerator. | Apply |
 | [Fin Startup Pack](https://fin.ai/startup-pack) | $6,500 in Fin AI credits, free for your first year | An AI agent that answers your customers, plus 52 partner offers in one application. | Apply |
 | [Help Scout for Startups](https://www.helpscout.com/startups/) | 6 months free of the Plus plan, AI agent included | One inbox for customer questions, with an AI agent. For startups under 2 years old. | Apply |
